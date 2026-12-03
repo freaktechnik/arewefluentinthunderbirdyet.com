@@ -1,6 +1,6 @@
 {
-"date": "2026-12-01",
-"revision": "bf5d6b02",
+"date": "2026-12-03",
+"revision": "b11276a4",
 "data": [
 {
 "file": "en-US/calendar/calendar/calendar-alarms.ftl",
@@ -504,7 +504,7 @@
 },
 {
 "file": "en-US/mail/chrome/messenger/messenger.dtd",
-"count": 622
+"count": 620
 },
 {
 "file": "en-US/mail/chrome/messenger/messenger.properties",
@@ -936,7 +936,7 @@
 },
 {
 "file": "en-US/mail/messenger/messageSend.ftl",
-"count": 57
+"count": 58
 },
 {
 "file": "en-US/mail/messenger/messageheader/headerFields.ftl",
