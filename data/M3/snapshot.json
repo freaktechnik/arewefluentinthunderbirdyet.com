@@ -1,6 +1,6 @@
 {
-"date": "2026-12-03",
-"revision": "b11276a4",
+"date": "2026-12-04",
+"revision": "e1491a18",
 "data": [
 {
 "file": "en-US/calendar/calendar/calendar-alarms.ftl",
@@ -836,7 +836,7 @@
 },
 {
 "file": "en-US/mail/messenger/calendarDialog.ftl",
-"count": 105
+"count": 106
 },
 {
 "file": "en-US/mail/messenger/certError.ftl",
