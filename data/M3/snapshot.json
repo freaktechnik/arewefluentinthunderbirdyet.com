@@ -1,6 +1,6 @@
 {
-"date": "2026-12-04",
-"revision": "e1491a18",
+"date": "2026-12-05",
+"revision": "3c02d648",
 "data": [
 {
 "file": "en-US/calendar/calendar/calendar-alarms.ftl",
@@ -756,7 +756,7 @@
 },
 {
 "file": "en-US/mail/messenger/aboutImport.ftl",
-"count": 123
+"count": 124
 },
 {
 "file": "en-US/mail/messenger/aboutProfilesExtra.ftl",
@@ -836,7 +836,7 @@
 },
 {
 "file": "en-US/mail/messenger/calendarDialog.ftl",
-"count": 106
+"count": 107
 },
 {
 "file": "en-US/mail/messenger/certError.ftl",
@@ -1060,7 +1060,7 @@
 },
 {
 "file": "en-US/mail/messenger/policies/policies-descriptions.ftl",
-"count": 78
+"count": 79
 },
 {
 "file": "en-US/mail/messenger/preferences/am-archiveoptions.ftl",
