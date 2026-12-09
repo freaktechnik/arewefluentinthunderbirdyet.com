@@ -1,6 +1,6 @@
 {
-"date": "2026-12-08",
-"revision": "17ea88bb",
+"date": "2026-12-09",
+"revision": "e2c0762e",
 "data": [
 {
 "file": "en-US/calendar/calendar/calendar-alarms.ftl",
@@ -711,10 +711,6 @@
 "count": 62
 },
 {
-"file": "en-US/mail/chrome/overrides/appstrings.properties",
-"count": 38
-},
-{
 "file": "en-US/mail/chrome/overrides/profileDowngrade.dtd",
 "count": 6
 },
@@ -759,6 +755,10 @@
 "count": 124
 },
 {
+"file": "en-US/mail/messenger/aboutNetError.ftl",
+"count": 1
+},
+{
 "file": "en-US/mail/messenger/aboutProfilesExtra.ftl",
 "count": 1
 },
@@ -792,7 +792,7 @@
 },
 {
 "file": "en-US/mail/messenger/accountcreation/accountHub.ftl",
-"count": 247
+"count": 256
 },
 {
 "file": "en-US/mail/messenger/accountcreation/accountSetup.ftl",
@@ -1145,6 +1145,10 @@
 {
 "file": "en-US/mail/messenger/preferences/system-integration.ftl",
 "count": 12
+},
+{
+"file": "en-US/mail/messenger/prompts.ftl",
+"count": 2
 },
 {
 "file": "en-US/mail/messenger/removeAccount.ftl",
