@@ -1,6 +1,6 @@
 {
-"date": "2026-12-09",
-"revision": "e2c0762e",
+"date": "2026-12-10",
+"revision": "6d202156",
 "data": [
 {
 "file": "en-US/calendar/calendar/calendar-alarms.ftl",
@@ -976,7 +976,7 @@
 },
 {
 "file": "en-US/mail/messenger/oauth.ftl",
-"count": 2
+"count": 5
 },
 {
 "file": "en-US/mail/messenger/oauthResultPage.ftl",
@@ -1060,7 +1060,7 @@
 },
 {
 "file": "en-US/mail/messenger/policies/policies-descriptions.ftl",
-"count": 79
+"count": 82
 },
 {
 "file": "en-US/mail/messenger/preferences/am-archiveoptions.ftl",
